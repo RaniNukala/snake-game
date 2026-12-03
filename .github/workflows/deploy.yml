@@ -30,4 +30,4 @@ jobs:
           echo "$SSH_KEY" > ~/.ssh/id_rsa
           chmod 600 ~/.ssh/id_rsa
           scp -o StrictHostKeyChecking=no k8s.yaml ubuntu@$EC2_HOST:/home/ubuntu/k8s.yaml
-          ssh -o StrictHostKeyChecking=no ubuntu@$EC2_HOST "kubectl apply -f /home/ubuntu/k8s.yaml && kubectl rollout restart deployment/snake-game"
+          ssh -o StrictHostKeyChecking=no ubuntu@$EC2_HOST "kubectl apply -f /home/ubuntu/k8s.yaml && /usr/local/bin/kubectl rollout restart deployment/snake-game"
