@@ -15,7 +15,7 @@ spec:
       containers:
         - name: snake-game
           image: nukalarani/snake-game:latest
-          imagePullPolicy: ALways
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
 ---
